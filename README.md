@@ -1,9 +1,8 @@
 # gesture-controlled-rc-transmitter
 Wireless hand-gesture controlled mechanical actuator system for FlySky FS-i6 RC transmitter using Arduino, MPU-6050, nRF24L01, and servo-driven push-rods.
-
+<img width="3096" height="4128" alt="20190403_215009" src="https://github.com/user-attachments/assets/3e9e4528-d3ec-4f88-a53e-330db5f106fd" />
 <img width="4128" height="3096" alt="20190403_214936(0)" src="https://github.com/user-attachments/assets/e3c9ae66-a7ed-4198-b210-5437ff046e5e" />
 <img width="4128" height="3096" alt="20190403_214923" src="https://github.com/user-attachments/assets/2f3b2023-c72a-4dba-8860-15c2c74e9447" />
-<img width="3096" height="4128" alt="20190403_215009" src="https://github.com/user-attachments/assets/3e9e4528-d3ec-4f88-a53e-330db5f106fd" />
 
 # Wireless Hand-Gesture Controlled RC Transmitter System
 
